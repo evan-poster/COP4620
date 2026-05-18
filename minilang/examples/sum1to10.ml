@@ -1,0 +1,8 @@
+// sum1to10.ml — Sum of 1 to 10 (while loop)
+let i: int = 1;
+let sum: int = 0;
+while (i <= 10) {
+  sum = sum + i;
+  i = i + 1;
+}
+print(sum);                  // 55
